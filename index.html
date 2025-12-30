@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spark Shop | Experience</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="cart-drawer" class="cart-drawer">
+        <div class="cart-header">
+            <h3>Seu Carrinho</h3>
+            <button onclick="toggleCart()">X</button>
+        </div>
+        <div id="cart-items">
+            </div>
+        <div class="cart-footer">
+            <button class="btn-checkout">Finalizar Compra</button>
+        </div>
+    </div>
+    <div id="overlay" onclick="toggleCart()"></div>
+
+    <header>
+        <div class="logo" onclick="irParaHome()" style="cursor:pointer">SPARK<span>SHOP</span></div>
+        <nav>
+            <a href="#" onclick="irParaHome()">Home</a>
+            <div class="cart-icon" onclick="toggleCart()">
+                <span id="cart-count">0</span>
+                <img src="https://cdn-icons-png.flaticon.com/512/1170/1170678.png" width="24">
+            </div>
+        </nav>
+    </header>
+
+    <div id="main-content">
+        </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
